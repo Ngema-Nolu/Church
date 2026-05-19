@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Oasis of Life Family Church Vosloorus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="header-container">
+    <div class="logo">
+      <img src="images/OLFC Logo.png" alt="Oasis of Life Family Church Logo">
+      <div class="logo-text">
+        <h1>OASIS OF LIFE FAMILY CHURCH VOSLOORUS</h1>
+        <p>THE CHURCH THAT LOVES AND CARES FOR GOD'S PEOPLE</p>
+      </div>
+    </div>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="sermons.html">Sermons</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="ministries.html">Ministries</a></li>
+        <li><a href="youth.html">Youth</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h2 class="section-title">Contact Us</h2>
+  <div class="grid">
+    <div class="card">
+      <h3 class="section-subtitle">Our Location</h3>
+      <p><strong>Address:</strong> Vosloorus, Gauteng, South Africa</p>
+      <p><strong>Email:</strong>olfcv30@gmail.com</p>
+      <p><strong>Phone:</strong> +27 83 669 0229</p>
+      
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.123456789!2d28.156789!3d-26.3456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDIwJzQ0LjQiUyAyOMKwMDknMjQuNCJF!5e0!3m2!1sen!2sza!4v1234567890"
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <a href="https://maps.app.goo.gl/66WZYLe5gNbLj5mj7?g_st=ic" target="_blank" class="btn">Open in Google Maps</a>
+    </div>
+    
+    <div class="card">
+      <h3 class="section-subtitle">Send a Message</h3>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 Oasis of Life Family Church Vosloorus. All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
